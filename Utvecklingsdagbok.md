@@ -1,28 +1,28 @@
 Welcome to the slutprojekt-webbutveckling wiki!
 
-# 2018-05-18
+# 2018-05-25
 
 ## Vad har jag gjort idag?
 
-* Idag har jag arbetat med bildhantering. Jag har gjort om alla mina bilder till rätt resolution och exporterat dem med kompression så att de inte tar så lång tid att ladda ned. Dessutom har jag arbetat med PS på min "om oss" bild. Jag har lagt till fåglar i bakgrunden och lagt till en tatuering på en person. Detta gjorde jag genom att arbeta med lagermaskar. Sedan har jag applicerat justeringsmaskar för att bilden ska se mer professionell och naturlig ut.
+* Idag har jag arbetat med bildhantering. Jag har gjort om alla mina bilder till samma resolution och exporterat dem med kompression så att de inte tar så lång tid att ladda ned. Dessutom har jag arbetat med PS på min "om oss" bild. Jag har lagt till fåglar i bakgrunden och lagt till en tatuering på en person. Detta gjorde jag genom att arbeta med lagermaskar. Sedan har jag applicerat justeringsmaskar för att bilden ska se mer professionell och naturlig ut. Dessutom har jag lagt till media queries för att den ska vara responsive.
 
 ## Vad har du lärt dig/vad vart svårt?
 * Jag har mestadels lärt mig om PS.
 
 ## Vad ska du göra nästa gång?
-* Jag ska göra så att min sida fungerar på desktop versionen.
+* Jag ska göra så att min sida fungerar bättre med olika upplösningar på webbläsaren.
 
 # 2018-05-24
 
 ## Vad har jag gjort idag?
 
-* Jag har gjort hela sidan typ.. kommer skriva mer här snart.
+* Jag har gjort i princip hela sidan. Lagt till alla sidtyper och utvecklat de olika sidtyperna.
 
 ## Vad har du lärt dig/vad vart svårt?
-* placeholder
+* Jag har lärt mig mer om grid-template-area och hur man lägger till stasis på sitt projekt.
 
 ## Vad ska du göra nästa gång?
-* placeholder
+* Jag ska redigera bilder så att de blir lika stora och komprimera dem.
 
 # 2018-05-18
 
